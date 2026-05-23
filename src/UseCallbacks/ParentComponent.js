@@ -3,6 +3,7 @@ import Count from './Count';
 import Button from './Button';
 import { useState, useRef } from 'react';
 import { useCallback } from 'react';
+/// ---- test ---//
 const  ParentComponent = () => {
   console.log("Render")
   const [salary, setSalary] = useState(50000);
