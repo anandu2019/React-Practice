@@ -14,6 +14,7 @@ import UseTransition from './Concurrent Rendering/useTransition';
 // import Person2 from './HOC/Person2';
  
 function App() {
+  console.log("logging in branch-feature")
   return (
     <div className="App">
       {/* <header className="App-header">
